@@ -1,0 +1,13 @@
+11:36:22.943 [main] INFO  testCases.TC007_CalculatorFormValidation - Entering Age: 37
+11:36:23.208 [main] INFO  testCases.TC007_CalculatorFormValidation - Entering Pulse Rate: 77
+11:36:23.423 [main] INFO  testCases.TC007_CalculatorFormValidation - Entering Blood Pressure: 136
+11:36:23.607 [main] INFO  testCases.TC007_CalculatorFormValidation - Clicking Calculate button
+11:36:23.729 [main] INFO  testCases.TC007_CalculatorFormValidation - Waiting for alert presence (3 seconds)
+11:36:23.736 [main] INFO  testCases.TC007_CalculatorFormValidation - Alert appeared. Accepting alert.
+11:36:23.743 [main] INFO  testCases.TC007_CalculatorFormValidation - Alert appeared for invalid inputs as expected
+11:36:35.403 [main] INFO  testCases.TC008_ResultPageTestValidation - TC008_ResultPageValidationTest- Starting test: isCalculatorFormPresent
+11:36:35.466 [main] INFO  testCases.TC008_ResultPageTestValidation - TC008_ResultPageValidationTest - Starting test: puttingCalculatorFieldsAndNavigatingToResultPage
+11:36:36.490 [main] INFO  testCases.TC008_ResultPageTestValidation - TC008_ResultPageValidationTest - Starting test: resultPageUICheck
+11:36:36.805 [main] INFO  testCases.TC008_ResultPageTestValidation - TC008_ResultPageValidationTest - Starting test: isScrollable
+11:36:36.885 [main] INFO  testCases.TC008_ResultPageTestValidation - TC008_ResultPageValidationTest - Starting test: isResizable
+11:36:36.949 [main] INFO  testCases.TC008_ResultPageTestValidation - TC008_ResultPageValidationTest- Starting test: goToHomeViaLogoText

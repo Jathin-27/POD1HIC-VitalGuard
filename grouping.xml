@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="BasicSuite" parallel="tests" thread-count="2">
+    <test name="ChromeTest">
+        <parameter name="browser" value="chrome"/>
+        <classes>
+<!--            <class name="testCases.TC001_URL_Validation"/>-->
+            <class name="testCases.TC002_HomePageTestValidation"/>
+            <class name="testCases.TC003_HeartPulsePageTestValidation"/>
+            <class name="testCases.TC004_BloodPressurePageTestValidation"/>
+            <class name="testCases.TC005_AgeFactorPageTestValidation"/>
+            <class name="testCases.TC006_TeamDetailsPageTestValidation"/>
+            <class name="testCases.TC007_CalculatorFormValidation"/>
+            <class name="testCases.TC008_ResultPageTestValidation"/>
+        </classes>
+    </test>
+<!--    <test name="EdgeTest">-->
+<!--        <parameter name="browser" value="edge"/>-->
+<!--        <classes>-->
+<!--            &lt;!&ndash;            <class name="testCases.TC001_URL_Validation"/>&ndash;&gt;-->
+<!--            <class name="testCases.TC002_HomePageTestValidation"/>-->
+<!--            <class name="testCases.TC003_HeartPulsePageTestValidation"/>-->
+<!--            <class name="testCases.TC004_BloodPressurePageTestValidation"/>-->
+<!--            <class name="testCases.TC005_AgeFactorPageTestValidation"/>-->
+<!--            <class name="testCases.TC006_TeamDetailsPageTestValidation"/>-->
+<!--            <class name="testCases.TC007_CalculatorFormValidation"/>-->
+<!--            <class name="testCases.TC008_ResultPageTestValidation"/>-->
+<!--        </classes>-->
+<!--    </test>-->
+</suite>
